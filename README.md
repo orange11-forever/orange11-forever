@@ -32,6 +32,7 @@ Building reliable systems where C++ performance meets AI retrieval.
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=00C7B7)
 ![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=A371F7)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=58A6FF)
@@ -50,9 +51,9 @@ Technologies I use and explore in these projects.
 
 | Area · 方向 | Technologies · 技术 |
 | --- | --- |
-| Systems & Desktop · 系统与桌面 | C++17/20 · Qt 6 · Electron · Linux · Network Programming |
-| Web & 3D · Web 与三维 | TypeScript · React · Vite · Three.js · React Three Fiber |
-| AI & Backend · AI 与后端 | Python · Node.js · FastAPI · LangChain · RAG · Multi-Agent Workflows |
+| Systems & Desktop · 系统与桌面 | C++17/20 · Qt 6 · Electron · WebView2 · Linux · Network Programming |
+| Web & 3D · Web 与三维 | TypeScript · React · Vite · ECharts · Three.js · React Three Fiber |
+| AI & Backend · AI 与后端 | Python · PyTorch · Ollama · FastAPI · Node.js · LangChain · RAG · Multi-Agent Workflows |
 | Data & Storage · 数据与存储 | PostgreSQL · pgvector · SQLite · ChromaDB · MinIO |
 | Engineering & Testing · 工程与测试 | CMake · pnpm · Docker · Git · Vitest · Playwright · pytest · CTest |
 
@@ -60,7 +61,18 @@ Technologies I use and explore in these projects.
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### 🔬 [Latent Lab](https://github.com/orange11-forever/Latent-Lab)
+
+A desktop experiment workbench for observing local AI models—tracking three-stage Ollama inference latency, isolated PyTorch training dynamics, layer-wise gradients, and single-variable controlled comparisons.
+
+面向本地 AI 模型的观察与对照实验桌面工作台，支持 Ollama 三阶段推理耗时拆解、PyTorch 独立子进程训练曲线与分层梯度采集，以及严格出处隔离的单变量实验对照。
+
+`Python` `PyTorch` `Ollama` `FastAPI` `TypeScript` `React` `ECharts` `SQLite` `WebView2`
+
+</td>
+<td width="50%" valign="top">
 
 ### 🏝️ [Astrisle · 星岛工作室](https://github.com/orange11-forever/Astrisle)
 
