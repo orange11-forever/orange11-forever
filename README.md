@@ -61,6 +61,19 @@ Technologies I use and explore in these projects.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🧪 [Agent Eval Harness](https://github.com/orange11-forever/agent-eval-harness)
+
+A trajectory and result-quality evaluation harness for tool-calling AI agents—combining JSONL golden suites, deterministic rule & opt-in LLM-as-a-Judge scoring, pytest CI gates, transactional SQLite/PostgreSQL storage, and a modern Light/Dark workbench with waterfall trace replay.
+
+面向工具调用型 Agent 的轨迹与结果质量评测框架，集 JSONL 黄金集、确定性规则与可选 LLM 裁判评分、pytest CI 质量门禁、SQLite/PostgreSQL 事务化存储，以及支持浅/深色主题与瀑布流轨迹回放的现代评测工作台于一体。
+
+`Python` `FastAPI` `SQLAlchemy` `Pydantic` `pytest` `TypeScript` `React` `Vite` `ECharts` `PostgreSQL` `SQLite` `Docker`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔬 [Latent Lab](https://github.com/orange11-forever/Latent-Lab)
