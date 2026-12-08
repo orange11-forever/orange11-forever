@@ -61,7 +61,7 @@ Technologies I use and explore in these projects.
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 🧪 [Agent Eval Harness](https://github.com/orange11-forever/agent-eval-harness)
 
@@ -70,6 +70,17 @@ A trajectory and result-quality evaluation harness for tool-calling AI agents—
 面向工具调用型 Agent 的轨迹与结果质量评测框架，集 JSONL 黄金集、确定性规则与可选 LLM 裁判评分、pytest CI 质量门禁、SQLite/PostgreSQL 事务化存储，以及支持浅/深色主题与瀑布流轨迹回放的现代评测工作台于一体。
 
 `Python` `FastAPI` `SQLAlchemy` `Pydantic` `pytest` `TypeScript` `React` `Vite` `ECharts` `PostgreSQL` `SQLite` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌿 [Worldline](https://github.com/orange11-forever/Worldline)
+
+A branching sandbox for AI agents. Each checkpoint captures task context, tool history, and workspace files so branches can explore different approaches independently. Users compare diffs and test results, then select a branch to apply after checking the original files for conflicts.
+
+面向 AI Agent 的分叉式沙箱。检查点保存任务上下文、工具调用历史和工作区文件，各分支从同一检查点独立尝试不同方案。用户比较文件差异和测试结果，选定分支后，系统核对原文件并在无冲突时写回改动。
+
+`AI Agents` `Checkpointing` `Sandboxing`
 
 </td>
 </tr>
@@ -142,19 +153,6 @@ A Qt 6 / C++17 Fight the Landlord game featuring single-player AI and server-aut
 基于 Qt 6 / C++17 的斗地主卡牌游戏，支持单机 AI 与服务器权威联机对战。
 
 `C++17` `Qt 6` `CMake` `Networking`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🌿 [Worldline](https://github.com/orange11-forever/Worldline)
-
-A branching sandbox for AI agents. Each checkpoint captures task context, tool history, and workspace files so branches can explore different approaches independently. Users compare diffs and test results, then select a branch to apply after checking the original files for conflicts.
-
-面向 AI Agent 的分叉式沙箱。检查点保存任务上下文、工具调用历史和工作区文件，各分支从同一检查点独立尝试不同方案。用户比较文件差异和测试结果，选定分支后，系统核对原文件并在无冲突时写回改动。
-
-`AI Agents` `Checkpointing` `Sandboxing`
 
 </td>
 </tr>
