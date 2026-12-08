@@ -145,6 +145,19 @@ A Qt 6 / C++17 Fight the Landlord game featuring single-player AI and server-aut
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🌿 [Worldline](https://github.com/orange11-forever/Worldline)
+
+A Python CLI prototype for branching AI agent tasks. Scripted agents try alternatives from the same checkpoint in separate working directories. Compare their diffs and test results, then pick a branch to apply after a conflict check.
+
+面向 AI Agent 任务分叉的 Python CLI 原型。脚本化 Agent 从同一检查点出发，在各自的工作目录尝试不同方案。用户可比较文件差异与测试结果，选定分支并通过冲突检查后写回。
+
+`Python` `Linux` `CLI`
+
+</td>
+</tr>
 </table>
 
 ## `04 // Signal` · GitHub 数据
