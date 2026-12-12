@@ -61,6 +61,19 @@ Technologies I use and explore in these projects.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### <img src="https://raw.githubusercontent.com/orange11-forever/Worklore/main/docs/brand/worklore-mark.svg" width="22" height="22" alt="" /> [Worklore](https://github.com/orange11-forever/Worklore)
+
+A workspace for teams and AI agents. One account can hold different roles across organizations, each with its own private drafts. Members can grant a personal assistant time-limited access to specific fields and preview exactly what teammates will see before sharing.
+
+面向人与智能体的组织协作平台。一个账号可在多个组织承担不同角色，各组织的私人草稿相互隔离。成员可以按字段和时限授权个人助理读取资料，分享前逐项确认项目成员能看到的内容。
+
+`Python` `FastAPI` `PostgreSQL` `Jinja2` `JavaScript` `Docker` `pytest` `Playwright`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🧪 [Agent Eval Harness](https://github.com/orange11-forever/agent-eval-harness)
