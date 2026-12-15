@@ -1,0 +1,24 @@
+query {
+  user(login: "orange11-forever") {
+    pinnedItems(first: 6, types: [REPOSITORY]) {
+      nodes { ... on Repository {
+        nameWithOwner description stargazerCount isPrivate primaryLanguage {name color}
+      }}
+    }
+    contributionsCollection {
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays {date contributionCount contributionLevel} }
+      }
+    }
+    repositories(ownerAffiliations: OWNER, privacy: PUBLIC, first: 100) {
+      totalCount
+      nodes {
+        name isFork stargazerCount
+        languages(first: 30, orderBy: {field: SIZE, direction: DESC}) {
+          edges {size node {name color}}
+        }
+      }
+    }
+  }
+}
