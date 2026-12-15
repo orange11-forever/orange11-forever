@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/mobile.svg">
-  <img width="100%" src="assets/profile.svg" alt="Haoran Chu · orange11-forever · C++, Python, TypeScript, React, PyTorch, Linux, FastAPI, PostgreSQL, Git, Electron, Three.js, Docker.">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orange11-forever/orange11-forever/c0de1dd6eeccd3afc7702b527f784e460b1b7460/assets/mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/orange11-forever/orange11-forever/c0de1dd6eeccd3afc7702b527f784e460b1b7460/assets/profile.svg" alt="Haoran Chu · orange11-forever · C++, Python, TypeScript, React, PyTorch, Linux, FastAPI, PostgreSQL, Git, Electron, Three.js, Docker.">
 </picture>
 
 <a href="https://github.com/orange11-forever/Worklore"><picture><source media="(max-width: 600px)" srcset="assets/worklore-small.svg"><img width="49%" src="assets/worklore.svg" alt="Worklore · 为团队分配智能体任务，核对授权和交付记录。"></picture></a> <a href="https://github.com/orange11-forever/agent-eval-harness"><picture><source media="(max-width: 600px)" srcset="assets/agent-eval-harness-small.svg"><img width="49%" src="assets/agent-eval-harness.svg" alt="Agent Eval Harness · 回放工具调用，检查智能体在哪一步偏离预期。"></picture></a>
