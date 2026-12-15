@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="title">
+  <title id="title">Haoran Chu — AI agents and systems programming</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#101225"/><stop offset=".52" stop-color="#171532"/><stop offset="1" stop-color="#302365"/>
+    </linearGradient>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".45" stop-color="white"/></linearGradient>
+    <mask id="east"><rect x="525" width="715" height="252" fill="url(#fade)"/></mask>
+    <radialGradient id="pulse"><stop stop-color="#ffab65" stop-opacity=".46"/><stop offset="1" stop-color="#ffab65" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1.35" fill="#beb5fe" opacity=".33"/></pattern>
+  </defs>
+  <rect width="1200" height="252" fill="url(#sky)"/>
+  <g mask="url(#east)" fill="none">
+    <rect x="525" width="700" height="252" fill="url(#dots)"/>
+    <path d="M525 155 C690 140 708 348 884 218 S1056 96 1240 112" stroke="#a995ff" opacity="0.12"/>
+    <path d="M525 160 C690 145 708 344 884 215 S1056 98 1240 117" stroke="#8176ec" opacity="0.13"/>
+    <path d="M525 165 C690 150 708 340 884 212 S1056 100 1240 122" stroke="#8176ec" opacity="0.14"/>
+    <path d="M525 170 C690 155 708 336 884 209 S1056 102 1240 127" stroke="#a995ff" opacity="0.16"/>
+    <path d="M525 175 C690 160 708 332 884 206 S1056 104 1240 132" stroke="#8176ec" opacity="0.17"/>
+    <path d="M525 180 C690 165 708 328 884 203 S1056 106 1240 137" stroke="#8176ec" opacity="0.18"/>
+    <path d="M525 185 C690 170 708 324 884 200 S1056 108 1240 142" stroke="#a995ff" opacity="0.19"/>
+    <path d="M525 190 C690 175 708 320 884 197 S1056 110 1240 147" stroke="#8176ec" opacity="0.20"/>
+    <path d="M525 195 C690 180 708 316 884 194 S1056 112 1240 152" stroke="#8176ec" opacity="0.22"/>
+    <path d="M525 200 C690 185 708 312 884 191 S1056 114 1240 157" stroke="#a995ff" opacity="0.23"/>
+    <path d="M525 205 C690 190 708 308 884 188 S1056 116 1240 162" stroke="#8176ec" opacity="0.24"/>
+    <path d="M525 210 C690 195 708 304 884 185 S1056 118 1240 167" stroke="#8176ec" opacity="0.25"/>
+    <path d="M525 215 C690 200 708 300 884 182 S1056 120 1240 172" stroke="#a995ff" opacity="0.26"/>
+    <path d="M525 220 C690 205 708 296 884 179 S1056 122 1240 177" stroke="#8176ec" opacity="0.28"/>
+    <path d="M525 225 C690 210 708 292 884 176 S1056 124 1240 182" stroke="#8176ec" opacity="0.29"/>
+    <path d="M525 230 C690 215 708 288 884 173 S1056 126 1240 187" stroke="#a995ff" opacity="0.30"/>
+    <path d="M525 235 C690 220 708 284 884 170 S1056 128 1240 192" stroke="#8176ec" opacity="0.31"/>
+    <path d="M525 240 C690 225 708 280 884 167 S1056 130 1240 197" stroke="#8176ec" opacity="0.32"/>
+    <path d="M525 245 C690 230 708 276 884 164 S1056 132 1240 202" stroke="#a995ff" opacity="0.34"/>
+    <path d="M525 250 C690 235 708 272 884 161 S1056 134 1240 207" stroke="#8176ec" opacity="0.35"/>
+    <path d="M525 255 C690 240 708 268 884 158 S1056 136 1240 212" stroke="#8176ec" opacity="0.36"/>
+    <path d="M525 260 C690 245 708 264 884 155 S1056 138 1240 217" stroke="#a995ff" opacity="0.37"/>
+    <path d="M525 265 C690 250 708 260 884 152 S1056 140 1240 222" stroke="#8176ec" opacity="0.38"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="56" y="128" font-size="82" font-weight="700" letter-spacing="-3" fill="#f6f8ff">Haoran Chu</text>
+    <text x="60" y="183" font-size="30" fill="#c9c6fa">AI agents &amp; systems programming</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path stroke="#ffab65" d="M642 126H752"/>
+    <path stroke="#a996ff" d="M752 126H1210"/>
+    <path stroke="#67dcff" d="M752 126C816 126 808 54 880 54H1210"/>
+    <path stroke="#a996ff" d="M880 126C944 126 936 198 1008 198H1210"/>
+    <path stroke="#67dcff" d="M1008 54C1072 54 1064 126 1136 126"/>
+    <g fill="#211c49" stroke="#a996ff">
+      <circle cx="880" cy="126" r="10"/><circle cx="1008" cy="198" r="10"/><circle cx="1136" cy="198" r="10"/>
+      <circle cx="1008" cy="126" r="10"/>
+    </g>
+    <g fill="#211c49" stroke="#67dcff">
+      <circle cx="880" cy="54" r="10"/><circle cx="1008" cy="54" r="10"/><circle cx="1136" cy="54" r="10"/>
+      <circle cx="1136" cy="126" r="12" fill="#67dcff"/>
+    </g>
+  </g>
+  <circle cx="752" cy="126" r="86" fill="url(#pulse)"/>
+  <circle cx="752" cy="126" r="32" fill="none" stroke="#ffab65" stroke-width="2" opacity=".55"/>
+  <circle cx="752" cy="126" r="17" fill="#ffab65" stroke="#ffe1b2" stroke-width="3"/>
+</svg>
