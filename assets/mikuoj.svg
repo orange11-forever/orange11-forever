@@ -1,6 +1,6 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="415" height="110" viewBox="466.5 729.5 415 110" role="img"><title>mikuOJ · 在 Linux 沙箱里运行提交的代码，支持六种语言。</title><rect x="466.5" y="729.5" width="415" height="110" fill="#0d1117"/>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="415" height="148" viewBox="466.5 729.5 415 148" role="img"><title>mikuOJ · 单机、多语言、安全隔离的竞赛判题系统 · A single-machine, multi-language, sandboxed competitive-programming judge</title><rect x="466.5" y="729.5" width="415" height="148" fill="#0d1117"/>
 <g transform="translate(467 730)" class="project">
-<rect x="0" y="0" width="414" height="109" rx="8" fill="#151923" stroke="#303543"/>
+<rect x="0" y="0" width="414" height="147" rx="8" fill="#151923" stroke="#303543"/>
 <rect x="19" y="16" width="2.5" height="2.5" rx="0" fill="#f4ce72" stroke="none"/>
 <rect x="21.5" y="16" width="2.5" height="2.5" rx="0" fill="#f4ce72" stroke="none"/>
 <rect x="24" y="16" width="2.5" height="2.5" rx="0" fill="#f4ce72" stroke="none"/>
@@ -46,10 +46,13 @@
 <rect x="34" y="36" width="2.5" height="2.5" rx="0" fill="#f4ce72" stroke="none"/>
 <rect x="36.5" y="36" width="2.5" height="2.5" rx="0" fill="#f4ce72" stroke="none"/>
 <text x="57" y="36" fill="#f4ce72" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">mikuOJ</text>
-<text x="19" y="66" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5" font-weight="400" text-anchor="start">在 Linux 沙箱里运行提交的代码，支持六种语言。</text>
+<text x="19" y="63" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5">单机、多语言、安全隔离的竞赛判题系统 ·</text>
+<text x="19" y="84" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5">A single-machine, multi-language, sandboxed</text>
+<text x="19" y="105" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5">competitive-programming judge</text>
+<g transform="translate(0 38)">
 <circle cx="24" cy="89" r="5" fill="#f34b7d"/>
 <text x="37" y="94" fill="#a0abbe" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">C++</text>
 <path d="M359 82l2 4.5 5 .6 -3.7 3.5 .9 5 -4.2 -2.3 -4.4 2.3 1 -5 -3.8 -3.5 5 -.6Z" fill="none" stroke="#a0abbe" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="375" y="94" fill="#a0abbe" font-family="Consolas,Menlo,monospace" font-size="14" font-weight="400" text-anchor="start">3</text>
 </g>
-</svg>
+</g></svg>

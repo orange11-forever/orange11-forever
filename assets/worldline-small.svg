@@ -1,4 +1,4 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="210" height="136" viewBox="0 0 210 136" role="img"><title>Worldline · 从同一检查点出发，比较两条执行路径的差异。</title><rect x="0" y="0" width="210" height="136" fill="#0d1117"/><rect x="0.5" y="0.5" width="209" height="135" rx="6" fill="#151923" stroke="#303543"/>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="210" height="211" viewBox="0 0 210 211" role="img"><title>Worldline · AI Agent 分叉式沙箱</title><rect x="0" y="0" width="210" height="211" fill="#0d1117"/><rect x="0.5" y="0.5" width="209" height="210" rx="6" fill="#151923" stroke="#303543"/>
 <rect x="13.6" y="14" width="1.6" height="1.6" rx="0" fill="#b39bff" stroke="none"/>
 <rect x="15.2" y="14" width="1.6" height="1.6" rx="0" fill="#b39bff" stroke="none"/>
 <rect x="16.8" y="14" width="1.6" height="1.6" rx="0" fill="#b39bff" stroke="none"/>
@@ -33,9 +33,9 @@
 <rect x="15.2" y="26.8" width="1.6" height="1.6" rx="0" fill="#b39bff" stroke="none"/>
 <rect x="16.8" y="26.8" width="1.6" height="1.6" rx="0" fill="#b39bff" stroke="none"/>
 <text x="36" y="28" fill="#b39bff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Worldline</text>
-<text x="12" y="60" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">从同一检查点出发，比较</text>
-<text x="12" y="83" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">两条执行路径的差异。</text>
+<text x="12" y="53" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14">AI Agent 分叉式沙箱</text>
+<g transform="translate(0 75)">
 <circle cx="18" cy="112" r="5" fill="#3572A5"/>
 <text x="30" y="117" fill="#a0abbe" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Python</text>
 <text x="150" y="117" fill="#a0abbe" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">☆ 1</text>
-</svg>
+</g></svg>

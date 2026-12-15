@@ -1,6 +1,6 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="415" height="110" viewBox="37.5 729.5 415 110" role="img"><title>Astrisle · 走进 3D 岛屿工作室，与智能体伙伴协作。</title><rect x="37.5" y="729.5" width="415" height="110" fill="#0d1117"/>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="415" height="148" viewBox="37.5 729.5 415 148" role="img"><title>Astrisle · Astrisle：让 AI 智能体在可交互的 3D 世界中工作、协作与陪伴。</title><rect x="37.5" y="729.5" width="415" height="148" fill="#0d1117"/>
 <g transform="translate(38 730)" class="project">
-<rect x="0" y="0" width="414" height="109" rx="8" fill="#151923" stroke="#303543"/>
+<rect x="0" y="0" width="414" height="147" rx="8" fill="#151923" stroke="#303543"/>
 <rect x="29" y="16" width="2.5" height="2.5" rx="0" fill="#ff91bc" stroke="none"/>
 <rect x="31.5" y="16" width="2.5" height="2.5" rx="0" fill="#ff91bc" stroke="none"/>
 <rect x="24" y="18.5" width="2.5" height="2.5" rx="0" fill="#ff91bc" stroke="none"/>
@@ -44,10 +44,12 @@
 <rect x="29" y="36" width="2.5" height="2.5" rx="0" fill="#ff91bc" stroke="none"/>
 <rect x="31.5" y="36" width="2.5" height="2.5" rx="0" fill="#ff91bc" stroke="none"/>
 <text x="57" y="36" fill="#ff91bc" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">Astrisle</text>
-<text x="19" y="66" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5" font-weight="400" text-anchor="start">走进 3D 岛屿工作室，与智能体伙伴协作。</text>
+<text x="19" y="63" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5">Astrisle：让 AI 智能体在可交互的 3D 世界中工作、</text>
+<text x="19" y="84" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5">协作与陪伴。</text>
+<g transform="translate(0 38)">
 <circle cx="24" cy="89" r="5" fill="#3178c6"/>
 <text x="37" y="94" fill="#a0abbe" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">TypeScript</text>
 <path d="M359 82l2 4.5 5 .6 -3.7 3.5 .9 5 -4.2 -2.3 -4.4 2.3 1 -5 -3.8 -3.5 5 -.6Z" fill="none" stroke="#a0abbe" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="375" y="94" fill="#a0abbe" font-family="Consolas,Menlo,monospace" font-size="14" font-weight="400" text-anchor="start">1</text>
 </g>
-</svg>
+</g></svg>

@@ -1,4 +1,4 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="210" height="136" viewBox="0 0 210 136" role="img"><title>Astrisle · 走进 3D 岛屿工作室，与智能体伙伴协作。</title><rect x="0" y="0" width="210" height="136" fill="#0d1117"/><rect x="0.5" y="0.5" width="209" height="135" rx="6" fill="#151923" stroke="#303543"/>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="210" height="211" viewBox="0 0 210 211" role="img"><title>Astrisle · Astrisle：让 AI 智能体在可交互的 3D 世界中工作、协作与陪伴。</title><rect x="0" y="0" width="210" height="211" fill="#0d1117"/><rect x="0.5" y="0.5" width="209" height="210" rx="6" fill="#151923" stroke="#303543"/>
 <rect x="18.4" y="14" width="1.6" height="1.6" rx="0" fill="#ff91bc" stroke="none"/>
 <rect x="20" y="14" width="1.6" height="1.6" rx="0" fill="#ff91bc" stroke="none"/>
 <rect x="15.2" y="15.6" width="1.6" height="1.6" rx="0" fill="#ff91bc" stroke="none"/>
@@ -42,9 +42,11 @@
 <rect x="18.4" y="26.8" width="1.6" height="1.6" rx="0" fill="#ff91bc" stroke="none"/>
 <rect x="20" y="26.8" width="1.6" height="1.6" rx="0" fill="#ff91bc" stroke="none"/>
 <text x="36" y="28" fill="#ff91bc" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Astrisle</text>
-<text x="12" y="60" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">走进 3D 岛屿工作室，</text>
-<text x="12" y="83" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">与智能体伙伴协作。</text>
+<text x="12" y="53" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14">Astrisle：让 AI 智能体在</text>
+<text x="12" y="75" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14">可交互的 3D 世界中工作、</text>
+<text x="12" y="97" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14">协作与陪伴。</text>
+<g transform="translate(0 75)">
 <circle cx="18" cy="112" r="5" fill="#3178c6"/>
 <text x="30" y="117" fill="#a0abbe" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">TypeScript</text>
 <text x="150" y="117" fill="#a0abbe" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">☆ 1</text>
-</svg>
+</g></svg>

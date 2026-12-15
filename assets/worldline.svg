@@ -1,6 +1,6 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="415" height="110" viewBox="37.5 606.5 415 110" role="img"><title>Worldline · 从同一检查点出发，比较两条执行路径的差异。</title><rect x="37.5" y="606.5" width="415" height="110" fill="#0d1117"/>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="415" height="148" viewBox="37.5 606.5 415 148" role="img"><title>Worldline · AI Agent 分叉式沙箱</title><rect x="37.5" y="606.5" width="415" height="148" fill="#0d1117"/>
 <g transform="translate(38 607)" class="project">
-<rect x="0" y="0" width="414" height="109" rx="8" fill="#151923" stroke="#303543"/>
+<rect x="0" y="0" width="414" height="147" rx="8" fill="#151923" stroke="#303543"/>
 <rect x="21.5" y="16" width="2.5" height="2.5" rx="0" fill="#b39bff" stroke="none"/>
 <rect x="24" y="16" width="2.5" height="2.5" rx="0" fill="#b39bff" stroke="none"/>
 <rect x="26.5" y="16" width="2.5" height="2.5" rx="0" fill="#b39bff" stroke="none"/>
@@ -35,10 +35,11 @@
 <rect x="24" y="36" width="2.5" height="2.5" rx="0" fill="#b39bff" stroke="none"/>
 <rect x="26.5" y="36" width="2.5" height="2.5" rx="0" fill="#b39bff" stroke="none"/>
 <text x="57" y="36" fill="#b39bff" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="start">Worldline</text>
-<text x="19" y="66" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5" font-weight="400" text-anchor="start">从同一检查点出发，比较两条执行路径的差异。</text>
+<text x="19" y="63" fill="#ced6e5" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="14.5">AI Agent 分叉式沙箱</text>
+<g transform="translate(0 38)">
 <circle cx="24" cy="89" r="5" fill="#3572A5"/>
 <text x="37" y="94" fill="#a0abbe" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Python</text>
 <path d="M359 82l2 4.5 5 .6 -3.7 3.5 .9 5 -4.2 -2.3 -4.4 2.3 1 -5 -3.8 -3.5 5 -.6Z" fill="none" stroke="#a0abbe" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="375" y="94" fill="#a0abbe" font-family="Consolas,Menlo,monospace" font-size="14" font-weight="400" text-anchor="start">1</text>
 </g>
-</svg>
+</g></svg>
