@@ -1,0 +1,30 @@
+name: Refresh pixel profile
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pixel-profile
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public profile and render cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -F query=@profile.graphql > "$RUNNER_TEMP/profile.json"
+          node refresh.mjs "$RUNNER_TEMP/profile.json"
+      - name: Publish changed artwork
+        run: |
+          git add README.md assets/activity.svg assets/pin-*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public pins and contribution artwork'
+          git push origin HEAD:main
