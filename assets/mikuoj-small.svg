@@ -1,0 +1,52 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="210" height="136" viewBox="0 0 210 136" role="img"><title>mikuOJ · 在 Linux 沙箱里运行提交的代码，支持六种语言。</title><rect x="0" y="0" width="210" height="136" fill="#0d1117"/><rect x="0.5" y="0.5" width="209" height="135" rx="6" fill="#151923" stroke="#303543"/>
+<rect x="12" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="13.6" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="15.2" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="16.8" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="18.4" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="20" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="21.6" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="23.200000000000003" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="24.8" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="26.4" y="14" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="12" y="15.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="26.4" y="15.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="12" y="17.2" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="15.2" y="17.2" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="26.4" y="17.2" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="12" y="18.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="16.8" y="18.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="26.4" y="18.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="12" y="20.4" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="15.2" y="20.4" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="20" y="20.4" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="21.6" y="20.4" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="23.200000000000003" y="20.4" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="26.4" y="20.4" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="12" y="22" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="26.4" y="22" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="12" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="13.6" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="15.2" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="16.8" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="18.4" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="20" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="21.6" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="23.200000000000003" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="24.8" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="26.4" y="23.6" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="18.4" y="25.200000000000003" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="20" y="25.200000000000003" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="15.2" y="26.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="16.8" y="26.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="18.4" y="26.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="20" y="26.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="21.6" y="26.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<rect x="23.200000000000003" y="26.8" width="1.6" height="1.6" rx="0" fill="#f4ce72" stroke="none"/>
+<text x="36" y="28" fill="#f4ce72" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">mikuOJ</text>
+<text x="12" y="60" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">在 Linux 沙箱里运行代码，</text>
+<text x="12" y="83" fill="#ced6e5" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">支持六种语言。</text>
+<circle cx="18" cy="112" r="5" fill="#f34b7d"/>
+<text x="30" y="117" fill="#a0abbe" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">C++</text>
+<text x="150" y="117" fill="#a0abbe" font-family="Microsoft YaHei,PingFang SC,sans-serif" font-size="15" font-weight="400" text-anchor="start">☆ 3</text>
+</svg>
