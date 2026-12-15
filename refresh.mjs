@@ -13,6 +13,8 @@ const days = cal.weeks.flatMap(w => w.contributionDays)
 assert(pins.length && repos.length === user.repositories.totalCount && days.length >= 365)
 const date = days.at(-1).date
 const hash = data => createHash('sha256').update(data).digest('hex').slice(0, 10)
+// Direct raw URLs avoid GitHub's /raw/ redirect. Only changed assets get a new URL.
+const assetURL = (file,data) => 'https://raw.githubusercontent.com/orange11-forever/orange11-forever/main/'+file+'?v='+hash(data)
 const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll('|', '&#124;')
 const images = new Map()
@@ -32,11 +34,12 @@ function svg(file,w,h,label,content,style=''){
 ${content}
 </svg>\n`
   images.set(file,data)
-  return file+'?v='+hash(data)
+  return assetURL(file,data)
 }
 function sprite(pattern,x,y,scale,c){
-  return pattern.split(' ').map((row,j)=>[...row].map((p,i)=>
-    p==='1'?rect(x+i*scale,y+j*scale,scale,scale,c):'').join('')).join('')
+  const d=pattern.split(' ').flatMap((row,j)=>[...row.matchAll(/1+/g)].map(run=>
+    'M'+run.index+' '+j+'h'+run[0].length+'v1h-'+run[0].length+'Z')).join('')
+  return `<path transform="translate(${x} ${y}) scale(${scale})" fill="${c}" d="${d}"/>`
 }
 const icons=[
   '0000110000 0011111100 1111111111 0111111110 1000110001 1111001111 0111111110 0001111000',
@@ -155,6 +158,7 @@ function activity(){
   })
   // Visit each week's busiest day. Move vertically first, then advance a week.
   const grid=['#252e42','#433d76','#6b56b8','#a186f2','#dbc9ff']
+  const squares=grid.map(()=>'')
   const route=[]
   const weeks=cal.weeks.slice(-53)
   let y=3,month=''
@@ -165,13 +169,17 @@ function activity(){
     route.push([col,y])
     week.forEach((d,row)=>{
       const level=['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE'].indexOf(d.contributionLevel)
-      g+=rect(40+15*col,202+15*row,12,12,grid[level]||grid[0],2)
+      squares[Math.max(0,level)]+='M'+(42+15*col)+' '+(204+15*row)+'h8v8h-8Z'
     })
     const m=week[0].date.slice(5,7)
     if(m!==month && col<52 && col>0){
       g+=text(40+15*col,193,'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[+m-1],12,dim,mono)
     }
     month=m
+  })
+  // A rounded 4px outline around an 8px square gives the original 12px cell.
+  squares.forEach((d,i)=>{
+    if(d)g+=`<path fill="${grid[i]}" stroke="${grid[i]}" stroke-width="4" stroke-linejoin="round" d="${d}"/>`
   })
   g+=text(40,325,'Last 12 months',12,dim,mono)+text(662,325,'Less',12,dim,mono)+text(799,325,'More',12,dim,mono)
   grid.forEach((c,i)=>g+=rect(703+17*i,315,11,11,c,2))
@@ -188,7 +196,7 @@ function activity(){
   }
   return svg('assets/activity.svg',870,354,'Public GitHub activity · '+date,g+'</g></g>',style)
 }
-const header=file=>file+'?v='+hash(readFileSync(file))
+const header=file=>assetURL(file,readFileSync(file))
 const picture=(large,small,label,w)=>`<picture><source media="(max-width: 600px)" srcset="${small}"><img width="${w}%" src="${large}" alt="${escape(label)}"></picture>`
 const title='Haoran Chu · orange11-forever · C++, Python, TypeScript, React, PyTorch, Linux, FastAPI, PostgreSQL, Git, Electron, Three.js, Docker.'
 let md=picture(header('assets/profile.svg'),header('assets/mobile.svg'),title,100)+'\n\n'
