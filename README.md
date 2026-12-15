@@ -6,4 +6,4 @@
 
 <a href="https://github.com/orange11-forever/Astrisle"><picture><source media="(max-width: 600px)" srcset="assets/pin-5-small.svg?v=b1ad9d6959"><img width="49%" src="assets/pin-5.svg?v=a1dd5b0393" alt="Astrisle · Astrisle：让 AI 智能体在可交互的 3D 世界中工作、协作与陪伴。"></picture></a> <a href="https://github.com/NJUPT-SAST-CXX/mikuOJ"><picture><source media="(max-width: 600px)" srcset="assets/pin-6-small.svg?v=67c6942661"><img width="49%" src="assets/pin-6.svg?v=c599b8ed99" alt="mikuOJ · 单机、多语言、安全隔离的竞赛判题系统 · A single-machine, multi-language, sandboxed competitive-programming judge"></picture></a>
 
-<img width="100%" src="assets/activity.svg?v=6a3430fb2e" alt="2026-12-15 · 828 contributions in the past year · language percentages by bytes in public non-fork repositories">
+<img width="100%" src="assets/activity.svg?v=53baeda02d" alt="2026-12-15 · 829 contributions in the past year · language percentages by bytes in public non-fork repositories">
