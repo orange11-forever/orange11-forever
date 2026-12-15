@@ -136,14 +136,22 @@ function activity(){
   const top=[...bytes].sort((a,b)=>b[1]-a[1])
   const sum=top.reduce((s,l)=>s+l[1],0)
   const langs=top.slice(0,4).concat([['Other',top.slice(4).reduce((s,l)=>s+l[1],0)]])
-  let x=40
-  langs.forEach(([name,n],i)=>{
+  // Reserve a dot, padding and a minimum gap for each label, in current rank order.
+  const labels=langs.map(([name,n])=>name+' '+(n*100/sum).toFixed(1)+'%')
+  const units=labels.map(label=>[...label].reduce((n,ch)=>n+(ch.codePointAt(0)>127?1:0.6),0))
+  const totalUnits=units.reduce((a,b)=>a+b,0)
+  const fontSize=Math.min(13.5,(790-14*langs.length-20*(langs.length-1))/totalUnits)
+  const gap=(790-14*langs.length-fontSize*totalUnits)/Math.max(1,langs.length-1)
+  let x=40, start=40
+  langs.forEach(([,n],i)=>{
     const c=['#78baff','#b39bff','#ff91bc','#f0cd73','#8391aa'][i]
     const w=790*n/sum
     g+=rect(x,126,Math.max(0,w-2),7,c,2);x+=w
-    const start=[40,206,403,524,706][i]
-    const label=name+' '+(n*100/sum).toFixed(1)+'%'
-    g+=rect(start,150,8,8,c,4)+text(start+14,159,label,Math.min(13.5,138/width(label)),dim,mono)
+    const length=units[i]*fontSize
+    g+=rect(start,150,8,8,c,4)
+    g+=text(start+14,159,labels[i],fontSize,dim,mono)
+      .replace('<text ',`<text textLength="${length}" lengthAdjust="spacingAndGlyphs" `)
+    start+=14+length+gap
   })
   // Visit each week's busiest day. Move vertically first, then advance a week.
   const grid=['#252e42','#433d76','#6b56b8','#a186f2','#dbc9ff']
