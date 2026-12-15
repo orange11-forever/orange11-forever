@@ -51,6 +51,11 @@ function width(s){
   return [...s].reduce((n,c)=>n+(/[^\x00-\x7F]/.test(c)?1:/[il.,' :;|]/.test(c)?.29:/[MW@]/.test(c)?.92:/[A-Z]/.test(c)?.7:.55),0)
 }
 function wrap(s,limit){
+  // Balance short Chinese descriptions instead of leaving one character alone.
+  if(/^[\u3400-\u9fff]+$/u.test(s) && s.length>limit && s.length<=limit*2){
+    const split=Math.floor(s.length/2)
+    if(Math.max(split,s.length-split)<=limit)return [s.slice(0,split),s.slice(split)]
+  }
   const lines = []
   let line = ''
   function add(token){
@@ -65,12 +70,24 @@ function wrap(s,limit){
   if(line.trim()) lines.push(line.trim())
   return lines
 }
+// Prefer phrase boundaries in narrow cards. New descriptions still wrap automatically.
+function mobileLines(s){
+  const phrases=[
+    '团队与智能体|共享的工作空间',
+    '解决大模型/Agent 输出|不确定性，实现“过程轨迹|+ 最终结果”双重质量门禁',
+    '本地 AI 模型观察与单变量|对照实验桌面工作台 ·|Local AI model|observation & controlled-|experiment desktop|workbench (Ollama × PyTorch)',
+    'Astrisle：让 AI 智能体在|可交互的 3D 世界中工作、|协作与陪伴。',
+    '单机、多语言、安全隔离的|竞赛判题系统 · A single-|machine, multi-language,|sandboxed competitive-|programming judge'
+  ]
+  const same=phrases.find(t=>t.replace(/[\s|]/g,'')===s.replace(/\s/g,''))
+  return same?same.split('|'):wrap(s,12.6)
+}
 const cards = pins.map((p,i)=>{
   assert(/^[\w.-]+\/[\w.-]+$/.test(p.nameWithOwner))
   const slug = p.nameWithOwner.split('/')[1]
   const name = ({'agent-eval-harness':'Agent Eval Harness','Latent-Lab':'Latent Lab'})[slug] || slug
   const desc = (p.description||'').trim().replace(/\s+/g,' ')
-  return {p,name,desc,lines:[wrap(desc,25),wrap(desc,12.6)],i}
+  return {p,name,desc,lines:[wrap(desc,25),mobileLines(desc)],i}
 })
 function card(item,mobile){
   const {name,p,desc,lines,i} = item
