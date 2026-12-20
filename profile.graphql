@@ -14,7 +14,7 @@ query {
     repositories(ownerAffiliations: OWNER, privacy: PUBLIC, first: 100) {
       totalCount
       nodes {
-        name isFork stargazerCount
+        name nameWithOwner description primaryLanguage {name color} isFork stargazerCount
         languages(first: 30, orderBy: {field: SIZE, direction: DESC}) {
           edges {size node {name color}}
         }

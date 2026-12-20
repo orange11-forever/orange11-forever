@@ -8,6 +8,10 @@ assert(!response.errors, 'Incomplete GitHub response')
 const user = response.data.user
 const pins = user.pinnedItems.nodes.filter(p => p.isPrivate === false)
 const repos = user.repositories.nodes
+// Keep Cairn featured even when all six native pin slots are in use.
+const cairn = repos.find(r => r.nameWithOwner === 'orange11-forever/Cairn')
+const featured = cairn && !pins.some(p => p.nameWithOwner === cairn.nameWithOwner)
+  ? [...pins,cairn] : pins
 const cal = user.contributionsCollection.contributionCalendar
 const days = cal.weeks.flatMap(w => w.contributionDays)
 assert(pins.length && repos.length === user.repositories.totalCount && days.length >= 365)
@@ -19,7 +23,7 @@ const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll('|', '&#124;')
 const images = new Map()
 const bg = '#0d1117', ink = '#f1f3ff', dim = '#acb6cc', mint = '#69e3c4'
-const colors = ['#ffac62',mint,'#b39bff','#78baff','#ff91bc','#f4ce72']
+const colors = ['#ffac62',mint,'#b39bff','#78baff','#ff91bc','#f4ce72','#76d9ed']
 const mono = 'Consolas,Menlo,monospace', sans = 'Segoe UI,Arial,Microsoft YaHei,PingFang SC,sans-serif'
 function rect(x,y,w,h,c,r=0){
   return `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" rx="${r}"/>`
@@ -47,7 +51,8 @@ const icons=[
   '0111001110 0101001010 0111001110 0010000100 0011111100 0010000000 0111000000 0101000000 0111000000',
   '0001111000 0000110000 0000110000 0001001000 0010000100 0111111110 0110111110 1111111111 0111111110',
   '0000110000 0011111100 0000110000 0001001000 0011001100 0111111110 1111111111 0011111100 0000110000',
-  '1111111111 1000000001 1010000001 1001000001 1010011101 1000000001 1111111111 0000110000 0011111100'
+  '1111111111 1000000001 1010000001 1001000001 1010011101 1000000001 1111111111 0000110000 0011111100',
+  '0000110000 0001111000 0000000000 0011111100 0111111110 0000000000 0111111110 1111111111 1111111111'
 ]
 // Approximate glyph widths, keeping English words together where possible.
 function width(s){
@@ -85,18 +90,28 @@ function mobileLines(s){
   const same=phrases.find(t=>t.replace(/[\s|]/g,'')===s.replace(/\s/g,''))
   return same?same.split('|'):wrap(s,12.6)
 }
-const cards = pins.map((p,i)=>{
+const cards = featured.map((p,i)=>{
   assert(/^[\w.-]+\/[\w.-]+$/.test(p.nameWithOwner))
   const slug = p.nameWithOwner.split('/')[1]
   const name = ({'agent-eval-harness':'Agent Eval Harness','Latent-Lab':'Latent Lab'})[slug] || slug
   const desc = (p.description||'').trim().replace(/\s+/g,' ')
-  return {p,name,desc,lines:[wrap(desc,25),mobileLines(desc)],i}
+  const wide = p===cairn && i%2===0
+  const parts=(p.description||'').trim().split(/\s{2,}/)
+  const lines = wide
+    ? [53,27].map(limit=>parts.flatMap(s=>{
+        if(width(s)<=limit || !s.includes(' · ')) return wrap(s,limit)
+        const features=s.split(' · '), middle=Math.ceil(features.length/2)
+        return [features.slice(0,middle).join(' · ')+' ·',features.slice(middle).join(' · ')]
+          .flatMap(line=>wrap(line,limit))
+      }))
+    : [wrap(desc,25),mobileLines(desc)]
+  return {p,name,desc,lines,i,wide}
 })
 function card(item,mobile){
   const {name,p,desc,lines,i} = item
   const pair = cards.slice(i-i%2,i-i%2+2)
   const rows = Math.max(2,...pair.map(c=>c.lines[mobile].length))
-  const w = mobile?210:415, h = (mobile?103:87)+21*rows
+  const w = item.wide?(mobile?420:840):(mobile?210:415), h = (mobile?103:87)+21*rows
   const x = mobile?12:18, c = colors[i]
   const titleSize = Math.min(mobile?16:20,(w-62)/width(name))
   const lang = p.primaryLanguage
@@ -201,10 +216,10 @@ const picture=(large,small,label,w)=>`<picture><source media="(max-width: 600px)
 const title='Haoran Chu · orange11-forever · C++, Python, TypeScript, React, PyTorch, Linux, FastAPI, PostgreSQL, Git, Electron, Three.js, Docker.'
 let md=picture(header('assets/profile.svg'),header('assets/mobile.svg'),title,100)+'\n\n'
 for(const item of cards){
-  const img=picture(card(item,0),card(item,1),item.name+' · '+item.desc,49)
+  const img=picture(card(item,0),card(item,1),item.name+' · '+item.desc,item.wide?99:49)
   md+='<a href="https://github.com/'+item.p.nameWithOwner+'">'+img+'</a>'+(item.i%2?'\n\n':' ')
 }
 md=md.trimEnd()+'\n\n<img width="100%" src="'+activity()+'" alt="'+date+' · '+cal.totalContributions+' contributions in the past year · language percentages by bytes in public non-fork repositories">\n'
 for(const [file,data] of images)writeFileSync(file,data)
 writeFileSync('README.md',md)
-console.log(date, pins.length,'pins,',cal.totalContributions,'contributions')
+console.log(date, cards.length,'featured projects,',cal.totalContributions,'contributions')
