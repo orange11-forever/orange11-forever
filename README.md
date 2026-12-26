@@ -8,4 +8,4 @@
 
 <a href="https://github.com/orange11-forever/Cairn"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/orange11-forever/orange11-forever/main/assets/pin-7-small.svg?v=b4b28e02fd"><img width="99%" src="https://raw.githubusercontent.com/orange11-forever/orange11-forever/main/assets/pin-7.svg?v=215f33219d" alt="Cairn · 面向软件研发团队的企业知识、项目任务与 Agent 协作平台 权限感知搜索 · 项目任务图 · Agent 编排 · 多模型接入 · 企业私有部署"></picture></a>
 
-<img width="100%" src="https://raw.githubusercontent.com/orange11-forever/orange11-forever/main/assets/activity.svg?v=269f58b2d1" alt="2026-12-26 · 922 contributions in the past year · language percentages by bytes in public non-fork repositories">
+<img width="100%" src="https://raw.githubusercontent.com/orange11-forever/orange11-forever/main/assets/activity.svg?v=07f05d7740" alt="2026-12-26 · 923 contributions in the past year · language percentages by bytes in public non-fork repositories">
